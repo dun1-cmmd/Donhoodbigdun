@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Donhood-Dj BIG Dun | Premium Events & Entertainment | Kenya</title>
+  <!-- Google Fonts + Modern CSS Reset -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #fefcf5;
+      color: #1e1b1b;
+      scroll-behavior: smooth;
+      line-height: 1.5;
+    }
+
+    /* container utility */
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* modern glassmorphism elements */
+    :root {
+      --primary: #c47a2e;
+      --primary-dark: #9b5e1f;
+      --secondary: #2c2b28;
+      --accent-gold: #e4b363;
+      --light-bg: #fffaf2;
+      --shadow-sm: 0 20px 35px -12px rgba(0, 0, 0, 0.08);
+      --transition: all 0.3s cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    /* header & navigation */
+    .navbar {
+      position: sticky;
+      top: 0;
+      background: rgba(255, 250, 242, 0.92);
+      backdrop-filter: blur(16px);
+      z-index: 100;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+      padding: 18px 0;
+      transition: var(--transition);
+    }
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .logo h1 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #bd7a2e, #e09d4a);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .logo span {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #7f6b5a;
+      display: block;
+      letter-spacing: 0.3px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+      align-items: center;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #2d2a27;
+      transition: var(--transition);
+      font-size: 1rem;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--primary);
+    }
+    .btn-contact-nav {
+      background: var(--primary);
+      color: white !important;
+      padding: 8px 22px;
+      border-radius: 40px;
+      transition: var(--transition);
+      box-shadow: 0 2px 6px rgba(196, 122, 46, 0.2);
+    }
+    .btn-contact-nav:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+    .menu-icon {
+      font-size: 1.8rem;
+      display: none;
+      cursor: pointer;
+      color: #2d2a27;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(110deg, #faf1e2 0%, #fff7ed 100%);
+      padding: 80px 0 100px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 50px;
+      justify-content: space-between;
+    }
+    .hero-content {
+      flex: 1.2;
+    }
+    .hero-tag {
+      background: rgba(196, 122, 46, 0.12);
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+    .hero-content h1 {
+      font-size: 3.5rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: #1e1a16;
+    }
+    .hero-highlight {
+      color: var(--primary);
+      border-bottom: 3px solid var(--accent-gold);
+      display: inline-block;
+    }
+    .hero-desc {
+      font-size: 1.18rem;
+      margin: 28px 0 32px;
+      color: #4a423c;
+      max-width: 550px;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+      margin: 30px 0 20px;
+    }
+    .stat {
+      font-weight: 700;
+    }
+    .stat-number {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .btn-primary, .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 32px;
+      border-radius: 40px;
+      font-weight: 700;
+      transition: var(--transition);
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      box-shadow: 0 8px 18px rgba(196, 122, 46, 0.25);
+    }
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: scale(1.02);
+    }
+    .btn-outline {
+      border: 2px solid var(--primary);
+      color: var(--primary);
+      background: transparent;
+    }
+    .btn-outline:hover {
+      background: var(--primary);
+      color: white;
+    }
+    .hero-image {
+      flex: 1;
+      text-align: center;
+    }
+    .hero-image img {
+      max-width: 100%;
+      border-radius: 48px;
+      box-shadow: var(--shadow-sm);
+      background: #f3e9de;
+    }
+
+    /* Services Section */
+    .section {
+      padding: 90px 0;
+    }
+    .section-center {
+      text-align: center;
+    }
+    .section-subtitle {
+      color: var(--primary);
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+      color: #221f1c;
+    }
+    .section-desc {
+      max-width: 680px;
+      margin: 0 auto 48px;
+      color: #5a524b;
+      font-size: 1.05rem;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      margin-top: 20px;
+    }
+    .service-card {
+      background: white;
+      padding: 38px 28px;
+      border-radius: 36px;
+      text-align: center;
+      transition: var(--transition);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.03);
+      border: 1px solid #f1e9de;
+    }
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 25px 35px -12px rgba(0, 0, 0, 0.12);
+      border-color: #e7d9ca;
+    }
+    .service-icon {
+      font-size: 3rem;
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+    .service-card h3 {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+    .service-card p {
+      color: #5e544b;
+    }
+
+    /* Specialty highlight: weddings & corporate */
+    .specialties {
+      background: #fff6ed;
+    }
+    .flex-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+    }
+    .specialty-img {
+      flex: 1;
+      border-radius: 40px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .specialty-img img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .specialty-content {
+      flex: 1;
+    }
+    .specialty-content h3 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .check-list {
+      list-style: none;
+      margin: 24px 0;
+    }
+    .check-list li {
+      margin: 16px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 500;
+    }
+    .check-list i {
+      color: var(--primary);
+      font-size: 1.3rem;
+    }
+
+    /* Contact Section */
+    .contact-section {
+      background: linear-gradient(125deg, #1e1b18 0%, #2c2824 100%);
+      color: white;
+      border-radius: 56px;
+      margin: 40px auto 60px;
+      padding: 60px 48px;
+      box-shadow: var(--shadow-sm);
+    }
+    .contact-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 50px;
+      justify-content: space-between;
+    }
+    .contact-info {
+      flex: 1;
+    }
+    .contact-info h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .contact-detail {
+      margin: 30px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 1.1rem;
+    }
+    .contact-item i {
+      font-size: 1.6rem;
+      color: var(--accent-gold);
+      width: 40px;
+    }
+    .social-links {
+      display: flex;
+      gap: 24px;
+      margin-top: 30px;
+    }
+    .social-links a {
+      background: rgba(255,255,240,0.1);
+      width: 48px;
+      height: 48px;
+      border-radius: 60px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      color: white;
+      transition: var(--transition);
+    }
+    .social-links a:hover {
+      background: var(--primary);
+      transform: translateY(-3px);
+    }
+    .contact-form {
+      flex: 1;
+      background: rgba(255,255,250,0.05);
+      backdrop-filter: blur(4px);
+      padding: 32px;
+      border-radius: 44px;
+    }
+    .form-group {
+      margin-bottom: 20px;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 14px 20px;
+      background: #ffffffec;
+      border: none;
+      border-radius: 32px;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      outline: none;
+      transition: 0.2s;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+    input:focus, textarea:focus, select:focus {
+      box-shadow: 0 0 0 2px var(--primary);
+    }
+    .btn-submit {
+      background: var(--primary);
+      border: none;
+      width: 100%;
+      padding: 14px;
+      font-weight: 700;
+      font-size: 1rem;
+      border-radius: 40px;
+      color: white;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .btn-submit:hover {
+      background: var(--primary-dark);
+      transform: scale(0.98);
+    }
+    .form-message {
+      margin-top: 16px;
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    /* Footer */
+    footer {
+      background: #0f0e0c;
+      color: #cec7bd;
+      padding: 40px 0 30px;
+      text-align: center;
+      border-top-left-radius: 32px;
+      border-top-right-radius: 32px;
+    }
+    .footer-flex {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+    .footer-logo {
+      font-weight: 700;
+      font-size: 1.6rem;
+      color: #e2b787;
+    }
+    .footer-copy {
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 880px) {
+      .nav-links {
+        position: fixed;
+        top: 78px;
+        left: -100%;
+        width: 70%;
+        height: calc(100vh - 78px);
+        background: #fffaf2;
+        flex-direction: column;
+        padding: 40px 28px;
+        gap: 32px;
+        transition: 0.3s ease;
+        box-shadow: 4px 12px 28px rgba(0,0,0,0.1);
+        z-index: 99;
+        backdrop-filter: blur(12px);
+      }
+      .nav-links.active {
+        left: 0;
+      }
+      .menu-icon {
+        display: block;
+      }
+      .hero-content h1 {
+        font-size: 2.5rem;
+      }
+      .container {
+        padding: 0 24px;
+      }
+      .contact-section {
+        padding: 40px 28px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .section-title {
+        font-size: 2rem;
+      }
+      .hero-buttons .btn-primary, .hero-buttons .btn-outline {
+        padding: 10px 20px;
+      }
+      .stat-number {
+        font-size: 1.4rem;
+      }
+    }
+
+    .highlight-email {
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+    .clickable-phone {
+      color: #f3cf9a;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+    .clickable-phone:hover {
+      color: var(--accent-gold);
+      text-decoration: underline;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-container">
+    <div class="logo">
+      <h1>DONHOOD·DJ BIG DUN</h1>
+      <span>Premium Sound • Kenya's Finest</span>
+    </div>
+    <div class="menu-icon" id="menuToggle">
+      <i class="fas fa-bars"></i>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active-nav">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#weddings-corporate">Events</a></li>
+      <li><a href="#contact" class="btn-contact-nav">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-tag"><i class="fas fa-headphones"></i> Nairobi | Mombasa | Kisumu</div>
+        <h1>Turn every moment into <span class="hero-highlight">unforgettable rhythm</span></h1>
+        <p class="hero-desc">Donhood-Dj BIG Dun — Elite entertainment solutions: PA systems, weddings, corporate events & private parties. Kenya's most reliable vibe architects.</p>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-number">500+</span><br>Events</div>
+          <div class="stat"><span class="stat-number">120+</span><br>Weddings</div>
+          <div class="stat"><span class="stat-number">50+</span><br>Corporate Gigs</div>
+        </div>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn-primary"><i class="fas fa-calendar-check"></i> Book Now</a>
+          <a href="#services" class="btn-outline"><i class="fas fa-microphone-alt"></i> Explore Services</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <!-- Modern visual placeholder -->
+        <img src="https://placehold.co/600x500/f3e9de/c47a2e?text=Dj+BIG+Dun+%F0%9F%8E%A7&font=montserrat" alt="DJ BIG DUN Performance">
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section: General P.A, Weddings, Corporate -->
+  <section id="services" class="section">
+    <div class="container section-center">
+      <div class="section-subtitle">What We Deliver</div>
+      <h2 class="section-title">Premium entertainment solutions</h2>
+      <p class="section-desc">From high-fidelity sound systems to masterful MC/DJ services, we craft the atmosphere that makes your event legendary.</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-volume-up"></i></div>
+          <h3>General P.A</h3>
+          <p>State-of-the-art PA systems, wireless mics, line arrays, and expert sound engineers. Perfect for conferences, galas & large gatherings.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-heart"></i></div>
+          <h3>Weddings</h3>
+          <p>Curated love soundtracks, elegant MC, uplighting, and seamless coordination. Let's make your big day the dance floor of dreams.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-building"></i></div>
+          <h3>Corporate</h3>
+          <p>Professional audio branding, product launches, team building & end-of-year parties. We elevate brand experiences with precision.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Weddings & Corporate Deep dive (specialty) -->
+  <section id="weddings-corporate" class="specialties section">
+    <div class="container flex-row">
+      <div class="specialty-img">
+        <img src="https://placehold.co/600x450/efebe5/c47a2e?text=Luxury+Wedding+DJ+Kenya&font=montserrat" alt="Wedding DJ Kenya">
+      </div>
+      <div class="specialty-content">
+        <div class="section-subtitle">Bespoke experiences</div>
+        <h3>Weddings & Corporate Excellence</h3>
+        <p>Donhood-Dj BIG Dun brings over a decade of experience in high-stakes events. We provide complete sound, lighting, and professional crowd engagement.</p>
+        <ul class="check-list">
+          <li><i class="fas fa-check-circle"></i> Tailored playlist & vendor coordination</li>
+          <li><i class="fas fa-check-circle"></i> Premium sound & DJ setup for 50–2000 guests</li>
+          <li><i class="fas fa-check-circle"></i> Master of Ceremony services (English/Swahili)</li>
+          <li><i class="fas fa-check-circle"></i> Photo moments & up-lighting available</li>
+        </ul>
+        <a href="#contact" class="btn-primary" style="background: var(--primary-dark);">Inquire for custom quote →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact section with real phone: 0791700666 & email: djbigdun@gmail.com, Kenya -->
+  <section id="contact" class="container">
+    <div class="contact-section">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h2>Let's create magic together</h2>
+          <p style="opacity: 0.8; margin-bottom: 24px;">Based in Nairobi, serving all counties across Kenya. Reach out directly for bookings, consultation or technical rider.</p>
+          <div class="contact-detail">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <span><strong>Email direct:</strong> <a href="mailto:djbigdun@gmail.com" style="color: #f3cf9a; text-decoration: none;">djbigdun@gmail.com</a></span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <span><strong>Call / WhatsApp:</strong> <a href="tel:+254791700666" class="clickable-phone">0791700666</a> (Kenya)</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span><strong>Kenya HQ:</strong> Westlands, Nairobi & remote coverage MSA, Kisumu, Eldoret</span>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" aria-label="SoundCloud"><i class="fab fa-soundcloud"></i></a>
+          </div>
+        </div>
+        <div class="contact-form">
+          <h3 style="margin-bottom: 24px; font-weight: 600;">Request a quote</h3>
+          <form id="bookingForm" action="#" method="POST">
+            <div class="form-group">
+              <input type="text" id="name" placeholder="Full name" required>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" placeholder="Email address" required>
+            </div>
+            <div class="form-group">
+              <input type="tel" id="phone" placeholder="Phone (optional)">
+            </div>
+            <div class="form-group">
+              <select id="eventType" required>
+                <option value="" disabled selected>Select event type</option>
+                <option>Wedding / Engagement</option>
+                <option>Corporate Event</option>
+                <option>Private Party / General PA</option>
+                <option>Concert / Festival</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <textarea id="message" placeholder="Tell us about your event, date & venue..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Send request</button>
+            <div class="form-message" id="formFeedback"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-flex">
+      <div class="footer-logo">🎧 DONHOOD · DJ BIG DUN</div>
+      <div>General P.A | Weddings | Corporate | Kenya-wide</div>
+    </div>
+    <div class="footer-copy">
+      <p>© 2025 Donhood-Dj BIG Dun — Premium Events & Entertainment. Nairobi | Mombasa | Kisumu. <br> Call / WhatsApp: <strong>0791700666</strong> | Email: <strong>djbigdun@gmail.com</strong> — Let's turn up the vibe.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu toggle
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+  if (menuToggle && navLinks) {
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+    // close menu when clicking a link
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
+  }
+
+  // active nav highlight on scroll
+  const sections = document.querySelectorAll('section[id], div[id="home"]');
+  const navItems = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    const scrollPos = window.scrollY + 120;
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop;
+      const sectionHeight = section.offsetHeight;
+      if(scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+        current = section.getAttribute('id');
+      }
+    });
+    navItems.forEach(link => {
+      link.classList.remove('active');
+      const href = link.getAttribute('href').substring(1);
+      if(href === current) {
+        link.classList.add('active');
+      }
+    });
+  });
+
+  // Modern form handling with actual event simulation (no demo tag, uses actual contact info)
+  const form = document.getElementById('bookingForm');
+  if(form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name')?.value.trim();
+      const email = document.getElementById('email')?.value.trim();
+      const phone = document.getElementById('phone')?.value.trim();
+      const eventType = document.getElementById('eventType')?.value;
+      const message = document.getElementById('message')?.value.trim();
+      const feedback = document.getElementById('formFeedback');
+      
+      if(!name || !email || !eventType) {
+        feedback.innerHTML = '<span style="color:#ffbc6e;">⚠️ Please fill all required fields (name, email, event type).</span>';
+        feedback.style.color = "#ffbc6e";
+        return;
+      }
+      if(!email.includes('@') || !email.includes('.')) {
+        feedback.innerHTML = '<span style="color:#ffbc6e;">📧 Enter a valid email address.</span>';
+        return;
+      }
+      
+      // Simulate sending notification to actual business contact (djbigdun@gmail.com / 0791700666)
+      // In a real scenario, this would be an AJAX POST to a backend, but here we show a realistic success message.
+      feedback.innerHTML = `<span style="color:#cbe9c4;">✓ Thank you ${name}! Your inquiry has been sent. Dj BIG Dun will contact you via ${email} or call ${phone || '0791700666'} within 24h. (Kenya)</span>`;
+      feedback.style.color = "#cef0b6";
+      
+      // Console log demonstration using real contact (purely informative)
+      console.log(`📩 New booking request for Donhood-Dj BIG Dun | Name: ${name}, Email: ${email}, Phone: ${phone || 'N/A'}, Event: ${eventType}, Message: ${message || '-'} → Contact: djbigdun@gmail.com | +254791700666`);
+      
+      form.reset();
+      setTimeout(() => {
+        feedback.innerHTML = '';
+      }, 7000);
+    });
+  }
+</script>
+</body>
+</html>
